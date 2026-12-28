@@ -71,6 +71,7 @@ public class AssetValidation : ModuleRules
 				"AssetReferenceRestrictions", 
 				"Blutility",
 				"AssetManagerEditor", 
+				"PhysicsCore",
 			}
 		);
 	}
