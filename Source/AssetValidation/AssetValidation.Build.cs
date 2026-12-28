@@ -72,6 +72,7 @@ public class AssetValidation : ModuleRules
 				"Blutility",
 				"AssetManagerEditor", 
 				"PhysicsCore",
+				"EnhancedInput",
 			}
 		);
 	}
